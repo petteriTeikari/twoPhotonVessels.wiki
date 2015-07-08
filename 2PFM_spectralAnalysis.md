@@ -7,7 +7,7 @@ With these spectral templates we can analyze spectral separability index _X<sub>
 The following shows a simplified light path of the Olympus FV1000MPE system (taken from <a href="http://www.med.und.edu/imaging/olympus_fv1000_mpe_basic_user_guide.pdf">here</a>
 
 ![Lightpath 1]
-(https://dl.dropboxusercontent.com/u/6757026/olympusFV1000MPE_opticalSetup.png)
+(https://dl.dropboxusercontent.com/u/6757026/olympusFV1000MPE_opticalSetup2.png)
 
 Check desired emission channel boxes to activate
 * RXD1: Violet
@@ -22,7 +22,7 @@ Check desired emission channel boxes to activate
 Alternative representation found also from <a href="https://pixel.univ-rennes1.fr/pdf/Light%20Pathway.pdf">here</a>
 
 ![Lightpath 2]
-(https://dl.dropboxusercontent.com/u/6757026/olympusFV1000MPE_opticalSetup2.png)
+(https://dl.dropboxusercontent.com/u/6757026/olympusFV1000MPE_opticalSetup.png)
 
 [1] Oheim M. 2010. Instrumentation for Live-Cell Imaging and Main Formats - Springer. In: Papkovsky, DB, editor. Humana Press. Methods in Molecular Biology 591. http://dx.doi.org/10.1007/978-1-60761-404-3_1.
 
