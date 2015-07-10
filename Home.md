@@ -2,7 +2,7 @@
 
 Update this later. The simplified workflow as a schematic shown there:
 
-![Analysis pipeline](https://dl.dropboxusercontent.com/u/6757026/vesselAnalysis_pipeline.png)
+![Analysis pipeline](https://dl.dropboxusercontent.com/u/6757026/githubFigures/vesselAnalysis_pipeline.png)
 
 The segmentation could be done for example with level sets which would give us implicit model (e.g. <a href="dx.doi.org/10.1007/978-0-387-09749-7_13">Ségonne and Fischl 2015</a>) of the vessel shape possibly eliminating the need to do the volumetric (voxel-based) surface extraction using the <a href="http://www.eriksmistad.no/marching-cubes-implementation-using-opencl-and-opengl/">Marching Cubes</a> algorithm or some other similar algorithm (see for example <a href="http://dx.doi.org/10.1007/s10846-014-0155-1">Wiemann et al., 2015</a>)
 
