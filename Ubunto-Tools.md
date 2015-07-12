@@ -1,1 +1,78 @@
-<div>LIBRARIES</div><div><b><br></b></div><div><b>ITK Linux Package Distributions</b></div><div><a href="http://www.itk.org/Wiki/ITK/Source#Ubuntu" target="_blank">http://www.itk.org/Wiki/ITK/Source#Ubuntu</a><br></div><div><br></div><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>sudo apt-get install libinsighttoolkit4-dev</div></blockquote><div><br></div><div><b>Installing VTK in Ubuntu and Making VTKPython Work</b><br></div><div><a href="http://kazenotaiyo.blogspot.ca/2010/06/installing-vtk-in-ubuntu-and-making.html" target="_blank">http://kazenotaiyo.blogspot.ca/2010/06/installing-vtk-in-ubuntu-and-making.html</a><br></div><div><br></div><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>sudo apt-get install libvtk5-dev</div></blockquote><div><br></div><div><b>OpenCV 3.0.0 on Ubuntu 14.04</b><br></div><div><a href="http://rodrigoberriel.com/2014/10/installing-opencv-3-0-0-on-ubuntu-14-04/" target="_blank">http://rodrigoberriel.com/2014/10/installing-opencv-3-0-0-on-ubuntu-14-04/</a><br></div><div><br></div><div><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>Follow the steps on tutorial, requires more steps than the others.</div><div><br></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>If you want to use OpenCV from Matlab, clone / build the following mexopencv repository: <a href="https://github.com/kyamagu/mexopencv" target="_blank">https://github.com/kyamagu/mexopencv</a></div></blockquote></div><div style="font-weight:bold"><b><br></b></div><div><b>VMTK </b></div><div><a href="http://www.vmtk.org/documentation/installation.html#linux-packages" target="_blank">http://www.vmtk.org/documentation/installation.html#linux-packages</a><br></div><div><b><br></b></div><div><b>FAST</b></div><div><a href="https://github.com/smistad/FAST" target="_blank">https://github.com/smistad/FAST</a><br></div><div><b><br></b></div><div><b>TubeTK</b></div><div><a href="http://www.paraview.org/Wiki/TubeTK/Build_Instructions#Linux_and_OS_X_2" target="_blank">http://www.paraview.org/Wiki/TubeTK/Build_Instructions#Linux_and_OS_X_2</a><br></div><div><br></div><div><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>git clone <a href="https://github.com/KitwareMedical/TubeTK" target="_blank">https://github.com/KitwareMedical/TubeTK</a><br></div><div>mkdir TubeTK-Release<br></div><div>cd TubeTK-Release<br></div><div>cmake ../TubeTK<br></div><div>make<br></div></blockquote></div><div><br></div><div><b>Point Cloud Library</b></div><div><a href="http://pointclouds.org/downloads/" target="_blank">http://pointclouds.org/downloads/</a><br></div><div><br></div><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl </div><div>sudo apt-get update </div><div>sudo apt-get install libpcl-all</div></blockquote><div><div><br></div></div><div><b>CGAL</b></div><div><a href="http://doc.cgal.org/latest/Manual/installation.html" target="_blank">http://doc.cgal.org/latest/Manual/installation.html</a><br></div><div><br></div><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>sudo apt-get install libcgal-dev </div><div>sudo apt-get install libcgal-demo</div></blockquote><div><br></div><div>Graphical (GUI) Tools </div><div><br></div><div><b>ImageJ/Fiji</b></div><div><a href="http://fiji.sc/" target="_blank">http://fiji.sc/</a><br></div><div><br></div><div><br></div><div><br></div><div><b>ITK-SNAP</b><br></div><div><b><br></b></div><div><b><br></b></div><div><b><br>Install MeshLab in Ubuntu 14.04</b><div><a href="http://sysads.co.uk/2014/06/install-meshlab-ubuntu-14-04/" target="_blank">http://sysads.co.uk/2014/06/install-meshlab-ubuntu-14-04/</a><br></div><div><br></div><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>sudo apt-add-repository ppa:zarquon42/meshlab  </div><div>sudo apt-get update  </div><div>sudo apt-get install meshlab</div></blockquote></div><div><br></div><div><b>Install Blender 2.74 in Ubuntu 14.04</b><br></div><div><a href="http://tipsonubuntu.com/2015/04/03/install-blender-2-74-ubuntu-14-04linux-mint-17/" target="_blank">http://tipsonubuntu.com/2015/04/03/install-blender-2-74-ubuntu-14-04linux-mint-17/</a><br></div><div><br></div><div><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>sudo add-apt-repository ppa:thomas-schiex/blender  </div><div>sudo apt-get update  </div><div>sudo apt-get install blender<br></div><div><br></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>If you would be needing human models, you might want do install MakeHuman: <a href="http://www.makehuman.org/index.php" target="_blank">http://www.makehuman.org/index.php</a> (See <a href="https://www.researchgate.net/post/How_can_I_generate_a_3D_model_of_human_foot_which_can_be_modified_according_to_patient_data_to_replicate_patients_foot_condition/1" target="_blank">discussion</a> on ResearchGate)</div><div><br></div></blockquote><b>KINECT EXTRA</b></div><div><b><br></b></div><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div>You need three packages installed in order to use Kinect in Ubuntu:</div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div><ul><li>OpenNI (v.1 or v.2 depending on your Kinect)</li><li>KinectSensor</li><li>NITE<br></li></ul></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-size:13px"><font face="monospace, monospace">mkdir Kinect</font><span style="font-family:Arial,Helvetica,sans-serif"> (e.g. to your home folder)</span></div></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-size:13px"><font face="monospace, monospace">cd Kinect</font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><br></div><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px">clone the <i>unstable</i> <b>OpenNI</b>, or you won&#39;t be able to compile SensorKinect.</div><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px">Do the following on a shell:</div><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><br></div></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">git clone <a href="https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2FOpenNI%2FOpenNI.git&amp;sa=D&amp;sntz=1&amp;usg=AFQjCNEjh3UIQgrxGwg8nvhCaibWWJOGGg" rel="nofollow" style="margin:0px;padding:0px;border:0px;vertical-align:baseline;text-decoration:none;color:rgb(102,17,204)" target="_blank">https://github.com/OpenNI/OpenNI.git</a></font></div></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">cd OpenNI</font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><b><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">git checkout unstable</font></b></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">cd Platform/Linux/CreateRedist</font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">./RedistMaker</font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">cd ../Redist/*</font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">sudo ./install.sh</font></div></blockquote></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><br></div><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px">then, to install <b>SensorKinect</b>:</div><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><br></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">git clone <a href="https://github.com/avin2/SensorKinect.git" rel="nofollow" style="margin:0px;padding:0px;border:0px;vertical-align:baseline;text-decoration:none;color:rgb(102,17,204)" target="_blank">https://github.com/avin2/SensorKinect.git</a></font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">cd SensorKinect</font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">git checkout unstable</font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">cd Platform/Linux/CreateRedist</font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">./RedistMaker</font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">cd ../Redist/*</font></div></blockquote><blockquote style="margin:0px 0px 0px 40px;border:none;padding:0px"><div style="margin:0px;padding:0px;border:0px;vertical-align:baseline;font-family:Arial,Helvetica,sans-serif;font-size:13px"><font face="&#39;courier new&#39;, monospace" style="margin:0px;padding:0px;border:0px;vertical-align:baseline">sudo ./install.sh</font></div></blockquote></blockquote></div>
+# LIBRARIES
+
+## ITK
+http://www.itk.org/Wiki/ITK/Source#Ubuntu
+
+    sudo apt-get install libinsighttoolkit4-dev
+
+## VTK
+http://kazenotaiyo.blogspot.ca/2010/06/installing-vtk-in-ubuntu-and-making.html
+
+    sudo apt-get install libvtk5-dev
+
+## OpenCV
+http://rodrigoberriel.com/2014/10/installing-opencv-3-0-0-on-ubuntu-14-04/
+
+Follow the steps on tutorial, requires more steps than the others.
+
+If you want to use OpenCV from Matlab, clone / build the following mexopencv repository: https://github.com/kyamagu/mexopencv
+
+## VMTK 
+http://www.vmtk.org/documentation/installation.html#linux-packages
+
+## FAST
+https://github.com/smistad/FAST
+
+## TubeTK
+http://www.paraview.org/Wiki/TubeTK/Build_Instructions#Linux_and_OS_X_2
+
+    git clone https://github.com/KitwareMedical/TubeTK
+    mkdir TubeTK-Release
+    cd TubeTK-Release
+    cmake ../TubeTK
+    make
+
+## Point Cloud Library (PCL)
+http://pointclouds.org/downloads/
+
+    sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl 
+    sudo apt-get update 
+    sudo apt-get install libpcl-all
+
+For Matlab wrappers, see e.g. http://www.mathworks.com/matlabcentral/fileexchange/40382-matlab-to-point-cloud-library
+
+## Computational Geometry Algorithms Library (CGAL)
+http://doc.cgal.org/latest/Manual/installation.html
+
+    sudo apt-get install libcgal-dev 
+    sudo apt-get install libcgal-demo
+
+For Matlab wrappers, see e.g. https://github.com/rcasero/gerardus/tree/master/matlab/CgalToolbox
+
+# Graphical (GUI) Tools 
+
+## ImageJ/Fiji
+http://fiji.sc/
+
+Download, no need to install nor compile.
+
+## ITK-SNAP
+http://www.itksnap.org/pmwiki/pmwiki.php?n=Downloads.SNAP3
+
+
+## Install MeshLab in Ubuntu 14.04
+http://sysads.co.uk/2014/06/install-meshlab-ubuntu-14-04/
+
+    sudo apt-add-repository ppa:zarquon42/meshlab  
+    sudo apt-get update  
+    sudo apt-get install meshlab
+
+
+## Install Blender 2.74 in Ubuntu 14.04
+http://tipsonubuntu.com/2015/04/03/install-blender-2-74-ubuntu-14-04linux-mint-17/
+
+    sudo add-apt-repository ppa:thomas-schiex/blender  
+    sudo apt-get update  
+    sudo apt-get install blender
+
+If you would be needing human models, you might want do install MakeHuman: http://www.makehuman.org/index.php (See discussion on [ResearchGate](https://www.researchgate.net/post/How_can_I_generate_a_3D_model_of_human_foot_which_can_be_modified_according_to_patient_data_to_replicate_patients_foot_condition/1))
