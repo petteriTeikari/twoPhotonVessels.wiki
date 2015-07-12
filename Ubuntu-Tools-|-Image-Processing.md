@@ -21,7 +21,16 @@ If you want to use OpenCV from Matlab, clone / build the following mexopencv rep
 http://www.vmtk.org/documentation/installation.html#linux-packages
 
 ## FAST
-https://github.com/smistad/FAST
+https://github.com/smistad/FAST/wiki/Linux-instructions
+
+    git clone https://github.com/smistad/FAST.git
+    cd FAST
+    git submodule init
+    git submodule update
+    mkdir build
+    cd build
+    cmake ../source/
+    make -j8
 
 ## TubeTK
 http://www.paraview.org/Wiki/TubeTK/Build_Instructions#Linux_and_OS_X_2
