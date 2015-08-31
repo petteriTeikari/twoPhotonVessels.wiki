@@ -20,7 +20,7 @@ for example with the Eigen3-flag:
 
 `cmake -DEIGEN3_INCLUDE_DIR=/usr/local/include/eigen3 -DCMAKE_BUILD_TYPE=Release ../..`
 
-`make` (no `make install' needed)
+`make` (no `make install` needed)
 
 ## Bilateral Smoothing
 
