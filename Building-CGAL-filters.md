@@ -16,7 +16,8 @@ and Eigen3 (http://eigen.tuxfamily.org/)
 ### Install with cmake / ccmake
 
 See the: "Here is an example of how to build the library in Release:"
-for example with the Eigen3-flag 
+for example with the Eigen3-flag:
+
 `cmake -DEIGEN3_INCLUDE_DIR=/usr/local/include/eigen3 -DCMAKE_BUILD_TYPE=Release ../..`
 
 ## Bilateral Smoothing
