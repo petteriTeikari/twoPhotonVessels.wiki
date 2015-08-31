@@ -29,11 +29,15 @@ for example with the Eigen3-flag:
 
 ### Possible errors
 
+**Problem:** 
+
 `fatal error: CGAL/bilateral_smooth_point_set.h: No such file or directory`
 
 `#include <CGAL/bilateral_smooth_point_set.h>`
 
 **Solution:** Do not use the `apt-get install libcgal-dev` option to install CGAL as `apt-get remove libcgal-dev` and re-install from the tarball (see above) fixed the problem.
+
+**Problem:** 
 
 `/CGAL/BilateralSmoothing/src/BSmoothing.cpp:27:3: error: ‘interNum’ was not declared in this scope
    interNum=2 ;`
@@ -43,6 +47,8 @@ for example with the Eigen3-flag:
 ## OutlierRemoval
 
 ### Possible errors
+
+**Problem:** 
 
 `OutlierRemoval/src/OutlierRem.cpp:30:31: error:`
 
@@ -60,6 +66,8 @@ for example with the Eigen3-flag:
 
 ### Possible errors
 
+**Problem:** 
+
 `fatal error: CGAL/mesh_segmentation.h: No such file or directory`
 
 `#include <CGAL/mesh_segmentation.h>`
@@ -69,6 +77,8 @@ for example with the Eigen3-flag:
 ## WLOP
 
 ### Possible errors
+
+**Problem:** 
 
 `fatal error: CGAL/wlop_simplify_and_regularize_point_set.h: No such file or directory`
 
