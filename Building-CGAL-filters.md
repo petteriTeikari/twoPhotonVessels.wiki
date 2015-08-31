@@ -20,10 +20,12 @@ for example with the Eigen3-flag:
 
 `cmake -DEIGEN3_INCLUDE_DIR=/usr/local/include/eigen3 -DCMAKE_BUILD_TYPE=Release ../..`
 
-`make` (no `make install` needed)
+`make -j4` 4 number of cores (you can use higher number as well)
+`make examples`
+`make demos`
+`sudo make install`
 
 ## Bilateral Smoothing
-
 
 ### Possible errors
 
@@ -31,7 +33,7 @@ for example with the Eigen3-flag:
 
 `#include <CGAL/bilateral_smooth_point_set.h>`
 
-**Solution:**
+**Solution:** Do not use the `apt-get install libcgal-dev` option to install CGAL as `apt-get remove libcgal-dev` and re-install from the tarball (see above) fixed the problem.
 
 ## OutlierRemoval
 
@@ -41,7 +43,7 @@ for example with the Eigen3-flag:
 
 `invalid conversion from ‘char*’ to ‘int’ [-fpermissive] int percentageRem=argv[2];`
 
-**Solution:**
+**Solution:** Do not use the `apt-get install libcgal-dev` option to install CGAL as `apt-get remove libcgal-dev` and re-install from the tarball (see above) fixed the problem.
 
 ## SDFRetrival
 
@@ -57,7 +59,7 @@ for example with the Eigen3-flag:
 
 `#include <CGAL/mesh_segmentation.h>`
 
-**Solution:**
+**Solution:** Do not use the `apt-get install libcgal-dev` option to install CGAL as `apt-get remove libcgal-dev` and re-install from the tarball (see above) fixed the problem.
 
 ## WLOP
 
@@ -67,4 +69,4 @@ for example with the Eigen3-flag:
 
 `#include <CGAL/wlop_simplify_and_regularize_point_set.h>`
 
-**Solution:**
+**Solution:** Do not use the `apt-get install libcgal-dev` option to install CGAL as `apt-get remove libcgal-dev` and re-install from the tarball (see above) fixed the problem.
