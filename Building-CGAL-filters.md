@@ -35,6 +35,11 @@ for example with the Eigen3-flag:
 
 **Solution:** Do not use the `apt-get install libcgal-dev` option to install CGAL as `apt-get remove libcgal-dev` and re-install from the tarball (see above) fixed the problem.
 
+`/CGAL/BilateralSmoothing/src/BSmoothing.cpp:27:3: error: ‘interNum’ was not declared in this scope
+   interNum=2 ;`
+
+**Solution:** ?
+
 ## OutlierRemoval
 
 ### Possible errors
@@ -43,7 +48,7 @@ for example with the Eigen3-flag:
 
 `invalid conversion from ‘char*’ to ‘int’ [-fpermissive] int percentageRem=argv[2];`
 
-**Solution:** Do not use the `apt-get install libcgal-dev` option to install CGAL as `apt-get remove libcgal-dev` and re-install from the tarball (see above) fixed the problem.
+**Solution:** ?
 
 ## SDFRetrival
 
