@@ -41,14 +41,6 @@ for example with the Eigen3-flag:
 
 ### Possible errors
 
-**Problem:** 
-
-`OutlierRemoval/src/OutlierRem.cpp:30:31: error:`
-
-`invalid conversion from ‘char*’ to ‘int’ [-fpermissive] int percentageRem=argv[2];`
-
-**Solution:** ?
-
 ## SDFRetrival
 
 `cd '$MAIN$/CGAL/SDFRetrival/'`
